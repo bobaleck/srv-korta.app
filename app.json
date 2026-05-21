@@ -1,0 +1,50 @@
+{
+  "expo": {
+    "name": "KORTA",
+    "slug": "korta-app",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "icon": "./assets/images/icon.png",
+    "scheme": "korta",
+    "userInterfaceStyle": "automatic",
+    "newArchEnabled": true,
+    "ios": {
+      "supportsTablet": true
+    },
+    "android": {
+      "package": "ru.korta.app",
+      "versionCode": 1,
+      "adaptiveIcon": {
+        "backgroundColor": "#000109",
+        "foregroundImage": "./assets/images/brand/korta_header_mark_light.png",
+        "monochromeImage": "./assets/images/brand/korta_header_mark_light.png"
+      },
+      "edgeToEdgeEnabled": true,
+      "predictiveBackGestureEnabled": false
+    },
+    "web": {
+      "output": "static",
+      "favicon": "./assets/images/favicon.png"
+    },
+    "plugins": [
+      "expo-router",
+      [
+        "expo-splash-screen",
+        {
+          "image": "./assets/images/splash-icon.png",
+          "imageWidth": 200,
+          "resizeMode": "contain",
+          "backgroundColor": "#F7F4EF",
+          "dark": {
+            "backgroundColor": "#000109"
+          }
+        }
+      ],
+      "expo-secure-store"
+    ],
+    "experiments": {
+      "typedRoutes": true,
+      "reactCompiler": true
+    }
+  }
+}
